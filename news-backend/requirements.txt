@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+requests
+sumy
+html5lib
+python-dotenv
+pydantic
+numpy
